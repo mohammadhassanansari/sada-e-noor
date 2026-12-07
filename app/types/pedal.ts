@@ -7,7 +7,7 @@ export type BottomTab =
   | "EQUALIZER"
   | "SETTINGS";
 export type EqPresetKey = "NAAT VOICE" | "FLAT" | "BASS BOOST" | "CLEAR VOCAL";
-export type UiTheme = "MARSHALL" | "CLASSIC";
+export type UiTheme = "MARSHALL" | "CLASSIC" | "OBSIDIAN";
 export type LangMode = "URDU" | "HINDI" | "HINGLISH" | "ENGLISH";
 
 export interface PedalPreset {
